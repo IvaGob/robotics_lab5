@@ -8,12 +8,15 @@ source install/setup.bash
 
 ---
 ### 3. Launch and test
-
+In one terminal:
 ```bash
 ros2 launch lab5 obstacle_avoidance_bringup.launch.py
 ```
-
-TurtleBot3 spawns at (0, 0) in the room. Your node should drive it toward the goal without colliding.
+In the second terminal:
+```bash
+ros2 launch lab5 obstacle_avoidance.py
+```
+TurtleBot3 spawns at (0, 0) in the room.
 
 ### 4. Tune parameters
 
